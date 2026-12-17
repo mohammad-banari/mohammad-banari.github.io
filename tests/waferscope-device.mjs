@@ -30,7 +30,7 @@ try {
       assert.match(await page.locator('#reading').innerText(), /104\.36/);
       assert.equal(await page.locator('#map rect').count(), 137);
 
-      await use(page.getByRole('button', { name: 'Wafer log' }));
+      await use(page.getByRole('button', { name: 'Wafer log', exact: true }));
       await page.getByRole('searchbox', { name: 'Search wafer ID' }).fill('W-036');
       const rows = page.locator('#rows tr');
       assert.equal(await rows.count(), 1);
