@@ -24,7 +24,14 @@ try {
   assert.equal(await page.locator('#map rect').count(), 137);
   await page.getByRole('link', { name: /Portfolio/ }).click();
   await page.getByRole('link', { name: /printable career summary/ }).click();
-  assert.match(await page.locator('h2').first().innerText(), /Education/);
+  assert.match(await page.locator('h2').first().innerText(), /Thin-film research experience/);
+  const experience = await page.locator('#experience').innerText();
+  assert.match(experience, /IKZ/);
+  assert.match(experience, /NbO₂/);
+  assert.match(experience, /post-annealing in oxygen/);
+  assert.match(experience, /CVD.*ALD/);
+  assert.equal(await page.getByRole('link', {name:'Live demo', exact:true}).getAttribute('href'),
+    'https://mohammad-banari.github.io/demo.html');
   await page.emulateMedia({media:'print'});
   assert.equal(await page.locator('.screen-only').first().isVisible(), false);
   assert.deepEqual(errors, []);
