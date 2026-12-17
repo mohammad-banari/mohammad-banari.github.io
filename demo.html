@@ -125,6 +125,20 @@ dialog p{margin:14px 0;line-height:1.6}
 
 .portfolio-link { color:#31594e; font-size:12px; }
 header .bar { flex-wrap:wrap; }
+
+/* Portfolio presentation only; dashboard behavior and data are unchanged. */
+:root{--ink:#17254a;--muted:#475873;--border:#dfe3f3;--blue:#4c39bc}
+body{background:#f5f6ff}
+header{border-top:4px solid #6250cf}
+header .bar{column-gap:clamp(12px,3vw,34px)}
+.portfolio-link{display:inline-flex;align-items:center;color:#3d2c9f;text-decoration:none;background:#efedff;border:1px solid #ded8ff;padding:7px 10px;border-radius:8px;font-weight:650;white-space:nowrap}
+.portfolio-link:hover{background:#e5e0ff}
+.primary:hover{background:#372990}
+.demo-context{background:#eae7ff;border-bottom:1px solid #dcd5fa;color:#342961}
+.demo-context .wrap{display:flex;align-items:center;justify-content:space-between;gap:6px 16px;flex-wrap:wrap;padding:9px 0;font-size:13px}
+.demo-context a{color:#3d2c9f;font-weight:700;text-underline-offset:3px}
+:focus-visible{outline:2px solid #5b49d6;outline-offset:3px}
+@media(max-width:550px){.portfolio-link{padding:5px 6px;font-size:11px}header .bar{gap:7px}.brand{gap:4px;font-size:16px}.brand svg{width:24px}.end{gap:0}header .primary{padding:7px 6px}}
 </style>
 </head>
 <body>
@@ -146,6 +160,7 @@ header .bar { flex-wrap:wrap; }
       <button id="import" class="primary"><i data-icon="upload"></i>Import CSV</button></div>
   </div>
 </header>
+<div class="demo-context"><div class="wrap"><span><strong>Software demo:</strong> starts with synthetic wafer data.</span><a href="research.html#epitaxy">See measured research ↗</a></div></div>
 <main class="wrap">
   <div class="intro bar">
     <div><h1 id="heading">Process overview</h1>

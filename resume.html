@@ -3,57 +3,108 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mohammad Banari’s public career summary.">
-  <title>Career Summary · Mohammad Banari</title>
+  <meta name="theme-color" content="#f6f7ff">
+  <meta name="description" content="Public résumé of Mohammad Banari: semiconductor process and optoelectronics research, industrial laboratory experience, and software projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Résumé · Mohammad Banari">
+  <meta property="og:description" content="Public résumé of Mohammad Banari: semiconductor process and optoelectronics research, industrial laboratory experience, and software projects.">
+  <title>Résumé · Mohammad Banari</title>
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
   <link rel="stylesheet" href="assets/style.css">
-</head>
-<body>
-  <main class="wrap inner-page">
-    <div class="bar screen-only"><a class="text-link" href="index.html">← Portfolio</a></div>
-    <h1>Mohammad Banari</h1>
-    <p class="lede">Solid-State Physicist · Thin Films, Process Data &amp; Scientific Software · Berlin, Germany</p>
-    <section id="experience">
-      <h2>Thin-film research experience</h2>
-      <p><strong>Leibniz Institute for Crystal Growth (IKZ), Berlin</strong> · Mar 2025–present</p>
-      <p>Student research assistant until Mar 2026; master’s researcher since Apr 2026.</p>
-      <ul>
-        <li>Grow epitaxial SrRuO₃ and NbO₂ films by pulsed laser deposition (PLD), vary growth parameters, and perform post-annealing in oxygen.</li>
-        <li>Characterize films with XRD and reciprocal space mapping (RSM) and atomic force microscopy (AFM). Use temperature-dependent van der Pauw measurements and analyze structure–property relationships in Python and OriginPro.</li>
-      </ul>
-      <p><strong>Luleå University of Technology, Sweden</strong> · Visiting Scholar, Jul 2021–Jun 2022</p>
-      <p>Worked on ZnO-based UV photodetectors and used chemical vapor deposition (CVD), atomic layer deposition (ALD), and sputtering for thin-film fabrication.</p>
-    </section>
-    <section>
-      <h2>Education</h2>
-      <ul>
-        <li><strong>PhD, Solid-State Physics</strong> · Semnan University, 2024</li>
-        <li><strong>MSc in Physics, in progress</strong> · Freie Universität Berlin</li>
-        <li><strong>Research focus:</strong> ZnO nanostructures, thin-film fabrication and characterization, and UV photodetectors.</li>
-      </ul>
-    </section>
-    <section>
-      <h2>Methods &amp; tools</h2>
-      <ul>
-        <li><strong>Additional lab methods:</strong> Ellipsometry, electron microscopy, UV–Vis spectroscopy, photoluminescence, and hydrothermal growth.</li>
-        <li><strong>Data:</strong> Python, scientific data analysis, curve fitting, and machine learning.</li>
-        <li><strong>Software projects:</strong> TypeScript, Java, Spring Boot, SQL, REST APIs, Git, and automated tests.</li>
-      </ul>
-    </section>
-    <section>
-      <h2>Selected projects &amp; publications</h2>
-      <ul>
-        <li><a href="https://github.com/mohammad-banari/Semiconductor_Dashboard"><strong>WaferScope</strong></a> · Thin-film process dashboard with wafer mapping and configurable review thresholds. <a href="https://mohammad-banari.github.io/demo.html">Live demo</a>.</li>
-        <li><a href="https://github.com/mohammad-banari/bank-transaction-reconciliation"><strong>Bank transaction reconciliation</strong></a> · Java/Spring Boot and MySQL service for CSV reconciliation and reporting, with Docker Compose setup and JUnit tests.</li>
-        <li><a href="https://github.com/mohammad-banari/customer_churn_app"><strong>Customer churn prediction</strong></a> · Python and Streamlit app for exploring Random Forest predictions.</li>
-        <li><a href="https://doi.org/10.1016/j.optmat.2023.114576">Ce-doped ZnO nanostructures for UV photodetection</a> · <cite>Optical Materials</cite> (2023).</li>
-      </ul>
-    </section>
-    <section>
-      <h2>Professional links</h2>
-      <p><a href="https://de.linkedin.com/in/mohammad-banari">LinkedIn</a> · <a href="https://github.com/mohammad-banari">github.com/mohammad-banari</a> · <a href="https://orcid.org/0000-0002-3432-5546">ORCID profile</a></p>
-      <p class="screen-only">To save this public summary as a PDF, use your browser’s Print → Save as PDF.</p>
-    </section>
+  </head>
+<body id="top" class="resume-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="identity" href="index.html"><span class="monogram" aria-hidden="true">MB</span><span>Mohammad Banari</span></a>
+      <nav aria-label="Main navigation">
+        <a href="experience.html">Experience</a>
+        <a href="research.html">Research</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="resume.html" aria-current="page">Résumé</a>
+        <a href="index.html#contact" class="nav-contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap resume-layout" tabindex="-1">
+    <article class="resume-sheet">
+      <header class="resume-header">
+        <div><p class="eyebrow">Public résumé <span class="slash" aria-hidden="true">/</span> Berlin, Germany</p>
+          <h1>Mohammad Banari</h1>
+          <p>Solid-State Physicist · Thin-Film Processes, Data &amp; Software Engineering</p>
+        </div>
+        <button type="button" class="button secondary print-button" onclick="window.print()">Print / save PDF</button>
+      </header>
+      <div class="resume-columns">
+        <div>
+          <section aria-labelledby="resume-experience" id="experience">
+            <h2 id="resume-experience">Thin-film research and industry experience</h2>
+            <article>
+              <h3>Thin-Film Epitaxy &amp; Data Analysis</h3>
+              <p class="resume-meta">Leibniz Institute for Crystal Growth (IKZ), Berlin · Mar 2025–present</p>
+              <p>Student research assistant until Mar 2026; master’s researcher since Apr 2026. Grow epitaxial SrRuO₃ and NbO₂ by PLD, perform post-annealing in oxygen, and analyze XRD/RSM, AFM, and van der Pauw transport data.</p>
+              <a class="text-link print-hide" href="experience.html#ikz">IKZ role details <span aria-hidden="true">↗</span></a>
+            </article>
+            <article>
+              <h3>Visiting Scholar — Semiconductor Materials &amp; Optoelectronics</h3>
+              <p class="resume-meta">Luleå University of Technology, Sweden · Jul 2021–Jun 2022</p>
+              <p>Fabricated CeO₂:ZnO–Cu₂O UV photodetectors and investigated dopant effects. Used CVD, ALD, and sputtering during thin-film research. The CZC-3 device gave 2.69 µA/W responsivity at 375 nm and 0 V.</p>
+              <a class="text-link print-hide" href="experience.html#lulea">Visiting Scholar role details <span aria-hidden="true">↗</span></a>
+            </article>
+            <article>
+              <h3>Research Assistant</h3>
+              <p class="resume-meta">Semnan University, Iran · Jun 2019–Jun 2021</p>
+              <p>Studied how ZnO seed-layer thickness affects the UV response of nanorods. Supervised about 20 students in lab work and taught measurement and COMSOL modelling skills.</p>
+            </article>
+            <article>
+              <h3>Laboratory Data Analyst</h3>
+              <p class="resume-meta">Jav Afzooneh Avar (J.A.A.), Tehran · May 2017–May 2019</p>
+              <p>Analyzed coating quality and thermal stability with design of experiments and statistical analysis. Prepared R&amp;D test reports for industrial clients.</p>
+            </article>
+          </section>
+        </div>
+        <div class="resume-aside">
+          <section aria-labelledby="resume-education">
+            <h2 id="resume-education">Education</h2>
+            <ul class="resume-list">
+              <li><strong>MSc, Physics</strong><br>Freie Universität Berlin · Expected Mar 2027</li>
+              <li><strong>PhD, Solid-State Physics</strong><br>Semnan University · 2024</li>
+              <li><strong>MSc, Solid-State Physics</strong><br>University of Mazandaran · 2017</li>
+              <li><strong>BSc, Physics</strong><br>Azad University · 2010</li>
+            </ul>
+          </section>
+          <section aria-labelledby="resume-methods">
+            <h2 id="resume-methods">Methods &amp; tools</h2>
+            <p><strong>Lab:</strong> PLD, CVD, ALD, sputtering, XRD/RSM, AFM, ellipsometry, and electrical measurements.</p>
+            <p><strong>Software:</strong> Python, TypeScript, Java, Spring Boot, SQL, Docker, and automated tests.</p>
+          </section>
+          <section aria-labelledby="resume-projects">
+            <h2 id="resume-projects">Selected projects</h2>
+            <ul class="resume-list">
+              <li><strong>WaferScope</strong><br><a href="https://mohammad-banari.github.io/demo.html">Live demo</a> · <a href="https://github.com/mohammad-banari/Semiconductor_Dashboard">Source code</a></li>
+              <li><a href="https://github.com/mohammad-banari/bank-transaction-reconciliation">Bank transaction reconciliation</a></li>
+              <li><a href="https://github.com/mohammad-banari/customer_churn_app">Bank customer churn prediction</a></li>
+            </ul>
+          </section>
+          <section aria-labelledby="resume-links">
+            <h2 id="resume-links">Professional links</h2>
+            <p><a href="https://de.linkedin.com/in/mohammad-banari">LinkedIn</a> · <a href="https://github.com/mohammad-banari">GitHub</a> · <a href="https://orcid.org/0000-0002-3432-5546">ORCID</a></p>
+            <p><a href="https://mohammad-banari.github.io/research.html#publications">Selected publications</a></p>
+          </section>
+        </div>
+      </div>
+    </article>
   </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Mohammad Banari <span class="footer-divider" aria-hidden="true">/</span> Berlin, Germany</span>
+      <div class="footer-links">
+        <a href="index.html">Portfolio home</a>
+        <a href="https://github.com/mohammad-banari">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://de.linkedin.com/in/mohammad-banari">LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

@@ -3,128 +3,169 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f7f2">
-  <meta name="description" content="Portfolio of Mohammad Banari, solid-state physicist in Berlin. Thin-film research, wafer process monitoring, scientific data analysis and software projects.">
+  <meta name="theme-color" content="#f6f7ff">
+  <meta name="description" content="Portfolio of Mohammad Banari, solid-state physicist in Berlin. Thin-film research, wafer process monitoring, experimental data analysis, and software projects.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Mohammad Banari — Thin Films &amp; Scientific Software">
-  <meta property="og:description" content="Selected projects in semiconductor process monitoring, experimental materials research and software engineering.">
-  <title>Mohammad Banari — Thin Films &amp; Scientific Software</title>
+  <meta property="og:title" content="Mohammad Banari — Thin Films, Process Data &amp; Scientific Software">
+  <meta property="og:description" content="Portfolio of Mohammad Banari, solid-state physicist in Berlin. Thin-film research, wafer process monitoring, experimental data analysis, and software projects.">
+  <title>Mohammad Banari — Thin Films, Process Data &amp; Scientific Software</title>
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
   <link rel="stylesheet" href="assets/style.css">
-</head>
-<body>
+  </head>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header id="top" class="site-header">
+  <header class="site-header">
     <div class="wrap header-inner">
-      <a class="identity" href="#top"><span class="monogram" aria-hidden="true">MB</span><span>Mohammad Banari</span></a>
+      <a class="identity" href="index.html" aria-current="page"><span class="monogram" aria-hidden="true">MB</span><span>Mohammad Banari</span></a>
       <nav aria-label="Main navigation">
+        <a href="experience.html">Experience</a>
+        <a href="research.html">Research</a>
         <a href="#projects">Projects</a>
-        <a href="#research">Research</a>
-        <a href="#background">Background</a>
+        <a href="resume.html">Résumé</a>
+        <a href="#contact" class="nav-contact">Contact</a>
       </nav>
-      <a class="header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
     </div>
   </header>
-  <main id="main">
-    <section class="wrap hero" aria-labelledby="intro">
-      <div>
-        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Berlin, Germany <span class="slash" aria-hidden="true">/</span> Solid-state physicist</p>
-        <h1 id="intro">Thin films, process data <em>&amp; scientific software.</em></h1>
-        <p class="lede">I’m Mohammad Banari, a physicist with a PhD in solid-state physics. I work with thin-film deposition and characterization, and build tools to make measurement data easier to inspect, compare, and explain.</p>
-        <div class="actions">
-          <a class="button primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
-          <a class="button" href="#background">View career summary <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-      <figure class="hero-figure">
-        <img src="assets/wafer.svg" alt="" width="580" height="465" fetchpriority="high">
-        <figcaption><span>01 / SPATIAL METROLOGY</span><span>Illustration</span></figcaption>
-      </figure>
-    </section>
-    <div class="wrap topic-strip" aria-label="Areas of work">
-      <span>01 · Thin-film deposition</span><span>02 · Materials characterization</span><span>03 · Scientific data analysis</span>
-    </div>
-    <section class="wrap section" id="projects" aria-labelledby="projects-heading">
-      <p class="eyebrow"><span class="slash">01 /</span> Selected projects</p>
-      <h2 id="projects-heading">Software for working with data</h2>
-      <article class="feature">
-        <div class="feature-copy">
-          <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Featured · Semiconductor tools</p>
-          <h3>WaferScope</h3>
-          <p>A browser-based dashboard for thin-film process monitoring. Compare thickness, temperature, pressure, and sheet resistance against editable limits, then inspect the wafer map for a flagged run.</p>
-          <ul class="tags" aria-label="Technologies"><li>TypeScript</li><li>SVG</li><li>CSV</li><li>Playwright</li></ul>
-          <div class="actions"><a class="button primary" href="demo.html">Open interactive demo <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="https://github.com/mohammad-banari/Semiconductor_Dashboard">Source code <span aria-hidden="true">↗</span></a></div>
-        </div>
-        <div class="feature-data">
-          <span class="eyebrow">Demo walkthrough</span>
-          <dl><div><dt>48</dt><dd>synthetic wafers</dd></div><div><dt>137</dt><dd>sites per wafer map</dd></div></dl>
-          <div class="run"><strong>Inspect W-036</strong><span>Start in the review queue. Film thickness and pressure both exceed the sample limits.</span></div>
-        </div>
-      </article>
-      <div class="project-grid">
-        <article class="project">
-          <p class="eyebrow"><span class="slash">02</span> / Backend engineering</p>
-          <h3>Bank transaction reconciliation</h3>
-          <p>Compare a ledger and a settlement file, flag missing or conflicting records, and generate daily and monthly reports. The sample workflow shows why importing the same file twice must not change the totals.</p>
-          <ul class="tags" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>MySQL</li><li>Docker</li><li>JUnit</li></ul>
-          <a class="text-link" href="https://github.com/mohammad-banari/bank-transaction-reconciliation">Source &amp; run instructions <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="project">
-          <p class="eyebrow"><span class="slash">03</span> / Applied machine learning</p>
-          <h3>Bank customer churn prediction</h3>
-          <p>A Python and Streamlit app for exploring which customers a Random Forest model flags as likely to leave. The project connects classification metrics to the cost of missing at-risk customers or contacting the wrong ones.</p>
-          <ul class="tags" aria-label="Technologies"><li>Python</li><li>scikit-learn</li><li>Streamlit</li></ul>
-          <a class="text-link" href="https://github.com/mohammad-banari/customer_churn_app">Source code <span aria-hidden="true">↗</span></a>
-        </article>
-      </div>
-    </section>
-    <section class="research-band" id="research" aria-labelledby="research-heading">
-      <div class="wrap section">
-        <p class="eyebrow"><span class="slash">02 /</span> Selected research</p>
-        <div class="research-grid">
-          <div>
-            <h2 id="research-heading">Measured results from the lab</h2>
-            <p class="lede">What changed after annealing an epitaxial SrRuO₃ film? The AFM surface and HRXRD peak changed, while the thickness estimate stayed at 27 nm in the measured series.</p>
-            <div class="actions">
-              <a class="button primary" href="research.html#epitaxy">View AFM &amp; XRD results <span aria-hidden="true">↗</span></a>
-              <a class="text-link" href="research.html#photodetectors">Published photodetector figures <span aria-hidden="true">↗</span></a>
-            </div>
+
+  <main id="main" tabindex="-1">
+    <div class="hero-shell">
+      <section class="wrap hero" aria-labelledby="intro">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Berlin, Germany <span class="slash" aria-hidden="true">/</span> PhD in Solid-State Physics</p>
+          <h1 id="intro">Thin films, process data <em>&amp; scientific software.</em></h1>
+          <p class="lede">I’m Mohammad Banari. I grow and characterize semiconductor and oxide thin films, and build software that makes experimental and process data easier to inspect.</p>
+          <div class="actions">
+            <a class="button primary" href="experience.html">Explore experience <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="research.html#epitaxy">See measured results <span aria-hidden="true">↗</span></a>
           </div>
-          <figure class="evidence-card">
-            <a href="research.html#epitaxy"><img src="assets/hrxrd-sro-annealing.webp"
-              alt="Measured HRXRD scans for a SrRuO₃ film before and after annealing, labeled 27 nm across all four conditions."
-              width="1400" height="1072" loading="lazy"></a>
-            <figcaption>Measured HRXRD · SrRuO₃ on DyScO₃</figcaption>
+        </div>
+        <article class="lab-spotlight" aria-labelledby="lab-spotlight-title">
+          <div class="spotlight-top"><span class="eyebrow"><span class="status-dot" aria-hidden="true"></span>From my IKZ research</span><span class="spotlight-tag">AFM + HRXRD</span></div>
+          <figure>
+            <a href="research.html#epitaxy"><img src="assets/afm-sro-annealing.webp"
+              width="1189" height="430" fetchpriority="high"
+              alt="Measured AFM height maps of an SrRuO₃ film as grown and after annealing at 500, 600, and 700 °C."></a>
+            <figcaption class="sr-only">Measured AFM data. Each panel has its own height scale.</figcaption>
           </figure>
-        </div>
-      </div>
-    </section>
+          <div class="spotlight-bottom">
+            <div class="spotlight-number" aria-hidden="true">27<small> nm</small></div>
+            <div><h2 id="lab-spotlight-title">Tracking an oxide film through annealing</h2>
+            <p>The surface changed while the X-ray thickness estimate stayed at <strong>27 nm</strong> in the reported series.</p></div>
+          </div>
+        </article>
+      </section>
+      <nav class="wrap route-grid" aria-label="Explore the portfolio">
+        <a class="route tone-indigo" href="#background"><span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 13h20m-12 0v3h4v-3"/></svg></span><span class="route-copy"><strong>Experience</strong><small>Research and industry roles</small></span><span aria-hidden="true">↓</span></a>
+        <a class="route tone-teal" href="#research"><span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v7l-6 10a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1l-6-10V3M7 15h10m-7 3h.01M14 17h.01"/></svg></span><span class="route-copy"><strong>Research</strong><small>Measured and published results</small></span><span aria-hidden="true">↓</span></a>
+        <a class="route tone-amber" href="#projects"><span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 4l-4 16"/></svg></span><span class="route-copy"><strong>Projects</strong><small>Working software and source code</small></span><span aria-hidden="true">↓</span></a>
+      </nav>
+    </div>
     <section class="wrap section" id="background" aria-labelledby="background-heading">
-      <p class="eyebrow"><span class="slash">03 /</span> Career summary</p>
-      <h2 id="background-heading">From experiment to analysis</h2>
-      <div class="bio-grid">
-        <div>
-          <p class="lede">I’m interested in roles where understanding the measurement matters as much as writing the software: semiconductor process and metrology, materials R&amp;D, and industrial data analysis.</p>
-          <a class="text-link" href="resume.html">View printable career summary <span aria-hidden="true">↗</span></a>
-        </div>
-        <dl class="skills">
-          <div><dt>Education</dt><dd>PhD, Solid-State Physics · Semnan University<br>MSc studies in Physics · Freie Universität Berlin</dd></div>
-          <div><dt>Experience</dt><dd>Thin-film researcher at the Leibniz Institute for Crystal Growth (IKZ), Berlin. Epitaxial SrRuO₃ and NbO₂ growth by pulsed laser deposition (PLD) and oxygen post-annealing.</dd></div>
-          <div><dt>Laboratory</dt><dd>XRD and reciprocal space mapping, AFM, ellipsometry, and electrical transport. Earlier thin-film fabrication work with CVD, ALD, and sputtering.</dd></div>
-          <div><dt>Software</dt><dd>Python for analysis and modeling; project work with TypeScript, Java, Spring Boot, and SQL</dd></div>
-        </dl>
+      <div class="section-head">
+        <div><p class="eyebrow category tone-indigo"><span class="slash">01 /</span> Experience</p>
+        <h2 id="background-heading">Thin films and optoelectronics</h2></div>
+        <a class="text-link" href="experience.html">View all four roles <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="preview-grid">
+        <article class="card tone-indigo">
+          <div class="card-top"><span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 10 5-10 5L2 8l10-5zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg></span><span class="chip">Mar 2025 – present</span></div>
+          <h3>Thin-Film Epitaxy &amp; Data Analysis</h3>
+          <p class="org">Leibniz Institute for Crystal Growth (IKZ) · Berlin</p>
+          <p>Grow epitaxial SrRuO₃ and NbO₂ by pulsed laser deposition, then use AFM, X-ray diffraction, and electrical measurements to see how growth and annealing change the films.</p>
+          <a class="text-link" href="experience.html#ikz">Explore the IKZ role <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="card tone-teal">
+          <div class="card-top"><span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v7l-6 10a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1l-6-10V3M7 15h10m-7 3h.01M14 17h.01"/></svg></span><span class="chip">Jul 2021 – Jun 2022</span></div>
+          <h3>Visiting Scholar — Semiconductor Materials &amp; Optoelectronics</h3>
+          <p class="org">Luleå University of Technology · Sweden</p>
+          <p>Fabricated self-powered ZnO-based UV photodetectors, compared how dopants affected their optical and electrical response, and collaborated on first-author publications.</p>
+          <a class="text-link" href="experience.html#lulea">Explore the Visiting Scholar role <span aria-hidden="true">↗</span></a>
+        </article>
       </div>
     </section>
-    <section class="contact" id="contact" aria-labelledby="contact-heading">
-      <div class="wrap section contact-inner">
-        <div><p class="eyebrow"><span class="slash">04 /</span> Contact</p><h2 id="contact-heading">Let’s connect.</h2><p>Based in Berlin. Open to full-time roles in semiconductor technology, R&amp;D, and industrial data analysis.</p></div>
-        <div class="actions"><a class="button primary" href="https://de.linkedin.com/in/mohammad-banari">LinkedIn <span aria-hidden="true">↗</span></a>
-          <a class="button" href="https://github.com/mohammad-banari">GitHub <span aria-hidden="true">↗</span></a>
-          <a class="button" href="https://orcid.org/0000-0002-3432-5546">ORCID <span aria-hidden="true">↗</span></a></div>
+    <section class="section surface-band" id="research" aria-labelledby="research-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow category tone-teal"><span class="slash">02 /</span> Research</p>
+          <h2 id="research-heading">Measured results from the lab</h2></div>
+          <a class="text-link" href="research.html">Browse the research case studies <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="preview-grid">
+          <article class="card figure-preview tone-teal">
+            <div class="figure-preview-media">
+              <a href="research.html#epitaxy"><img src="assets/hrxrd-sro-annealing.webp" width="1400" height="1072" loading="lazy"
+                alt="Symmetric X-ray diffraction patterns from the annealing series, all labeled 27 nm."></a>
+            </div>
+            <div class="figure-preview-copy"><span class="chip">Measured thesis results</span>
+              <h3>Oxide epitaxy and annealing</h3>
+              <p>Compare the AFM topography and X-ray scans to see what annealing changed in a SrRuO₃ film.</p>
+              <a class="text-link" href="research.html#epitaxy">View AFM &amp; XRD results <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="card figure-preview tone-indigo">
+            <div class="figure-preview-media">
+              <a href="research.html#photodetectors"><img src="assets/banari-ceramint-fig3.webp" width="1800" height="1104" loading="lazy"
+                alt="Published electron micrographs comparing ZnO rods, cerium-containing hybrid nanorods, and the Cu₂O-coated structure."></a>
+            </div>
+            <div class="figure-preview-copy"><span class="chip">First-author publication</span>
+              <h3>Self-powered UV photodetectors</h3>
+              <p>See how CeO₂:ZnO–Cu₂O devices were fabricated and how they responded to UV light at zero bias.</p>
+              <a class="text-link" href="research.html#photodetectors">View the published figures <span aria-hidden="true">↗</span></a>
+              <p class="micro-credit">Fig. 3, Banari et al., <a href="https://doi.org/10.1016/j.ceramint.2024.10.254"><cite>Ceramics International</cite></a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · resized</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section" id="projects" aria-labelledby="projects-heading">
+      <div class="section-head">
+        <div><p class="eyebrow category tone-amber"><span class="slash">03 /</span> Software projects</p>
+        <h2 id="projects-heading">Software for working with data</h2></div>
+      </div>
+      <div class="project-grid">
+        <article class="card project-card tone-teal">
+          <div class="card-top"><span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 10 5-10 5L2 8l10-5zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg></span><span class="chip">Interactive demo</span></div>
+          <h3>WaferScope</h3>
+          <p>Monitor thickness, temperature, pressure, and sheet resistance against adjustable limits. Open a flagged run to inspect its wafer map.</p>
+          <ul class="tags" aria-label="Methods and tools"><li>TypeScript</li><li>SVG</li><li>CSV</li><li>Playwright</li></ul>
+          <p class="project-note">Demo data: 48 synthetic wafers.</p>
+          <div class="project-links"><a class="button primary" href="demo.html">Open interactive demo <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/mohammad-banari/Semiconductor_Dashboard">Source code <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="card project-card tone-indigo">
+          <div class="card-top"><span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m2 8 10-5 10 5v2H2V8zm3 3v7m5-7v7m4-7v7m5-7v7M2 21h20"/></svg></span><span class="chip">Backend engineering</span></div>
+          <h3>Bank transaction reconciliation</h3>
+          <p>Compare ledger and settlement files, flag missing or conflicting records, and generate daily and monthly reports without double-counting reimports.</p>
+          <ul class="tags" aria-label="Methods and tools"><li>Java</li><li>Spring Boot</li><li>MySQL</li><li>Docker</li><li>JUnit</li></ul>
+          <div class="project-links"><a class="text-link" href="https://github.com/mohammad-banari/bank-transaction-reconciliation">Source &amp; run instructions <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="card project-card tone-amber">
+          <div class="card-top"><span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M7 15l4-5 4 3 5-7"/></svg></span><span class="chip">Applied machine learning</span></div>
+          <h3>Bank customer churn prediction</h3>
+          <p>A Streamlit app that validates inputs and runs individual or batch churn predictions. It shows how metrics such as recall help evaluate a model before using its results.</p>
+          <ul class="tags" aria-label="Methods and tools"><li>Python</li><li>scikit-learn</li><li>Streamlit</li><li>pytest</li></ul>
+          <div class="project-links"><a class="text-link" href="https://github.com/mohammad-banari/customer_churn_app">Source code <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="contact-card">
+        <div><p class="eyebrow"><span class="slash">04 /</span> Contact</p>
+          <h2 id="contact-heading">Let’s connect.</h2>
+          <p>Based in Berlin. Interested in full-time roles in semiconductor technology, materials R&amp;D, and industrial data analysis.</p></div>
+        <div class="actions"><a class="button light" href="https://de.linkedin.com/in/mohammad-banari">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="button inverted" href="resume.html">View printable résumé <span aria-hidden="true">↗</span></a>
+          <a class="button inverted" href="https://orcid.org/0000-0002-3432-5546">ORCID <span aria-hidden="true">↗</span></a></div>
       </div>
     </section>
   </main>
-  <footer class="wrap"><span>Mohammad Banari · Portfolio</span><a href="#top">Back to top ↑</a></footer>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Mohammad Banari <span class="footer-divider" aria-hidden="true">/</span> Berlin, Germany</span>
+      <div class="footer-links">
+        <a href="#top">Back to top ↑</a>
+        <a href="https://github.com/mohammad-banari">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://de.linkedin.com/in/mohammad-banari">LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
