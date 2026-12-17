@@ -17,6 +17,20 @@ try {
     await page.setViewportSize({ width, height: 850 });
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'overflow at ' + width);
   }
+  await page.getByRole('link', { name: /View AFM & XRD results/ }).click();
+  assert.match(await page.locator('#epitaxy').innerText(), /27 nm/);
+  assert.match(await page.locator('#separate-run + p').innerText(), /47 nm/);
+  assert.equal(await page.locator('.evidence-grid img').count(), 4);
+  for (const fig of await page.locator('.evidence-grid img').all()) {
+    await fig.scrollIntoViewIfNeeded();
+    assert.ok(await fig.evaluate(async image => {
+      await image.decode();
+      return image.naturalWidth > 0;
+    }));
+  }
+  assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  assert.equal(await page.locator('#photodetectors a[href="https://creativecommons.org/licenses/by/4.0/"]').count(), 1);
+  await page.goto(entry);
   await page.getByRole('link', { name: /Open interactive demo/ }).click();
   assert.match(await page.locator('#cards').innerText(), /43 of 48/);
   await page.getByRole('button', { name: 'W-036' }).click();

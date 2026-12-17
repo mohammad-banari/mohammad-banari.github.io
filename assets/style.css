@@ -107,3 +107,23 @@ footer { display:flex; justify-content:space-between; gap:1rem; padding-block:1.
   .inner-page section { break-inside:avoid }
   a { text-decoration:none }
 }
+
+/* Research figures retain their original axes and aspect ratios. */
+.evidence-intro { padding-bottom:2.5rem }
+.evidence-intro h1 { font-size:clamp(2.4rem,5.75vw,5rem); margin-block:1rem }
+.evidence-section { padding-top:2.75rem }
+.evidence-kpis,.evidence-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin-block:1.55rem }
+.evidence-kpis { max-width:860px }
+.evidence-kpis div { display:grid; align-content:start; gap:.3rem; padding:1rem 1.15rem; background:#fff; border:1px solid var(--line); border-radius:.8rem }
+.evidence-kpis strong { font-size:clamp(1.3rem,3vw,2rem); letter-spacing:-.03em; line-height:1.15; color:var(--green) }
+.evidence-kpis span,.source-note { color:var(--muted); font-size:.9rem }
+.evidence-card { min-width:0; border:1px solid var(--line); border-radius:.85rem; overflow:hidden; background:#fff }
+.evidence-card a { display:block }
+.evidence-card a:focus-visible { outline-offset:-4px }
+.evidence-card img { width:100%; background:#fff }
+.evidence-card figcaption { padding:.95rem 1rem; border-top:1px solid var(--line); font:normal .9rem/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal }
+.evidence-card figcaption strong { display:block; margin-bottom:.3rem; color:var(--ink) }
+.evidence-note { max-width:76ch; border-inline-start:3px solid #6c9070; padding:.2rem 1.1rem; margin-top:1.7rem }
+.evidence-note h3 { font-size:1.18rem; margin-bottom:.55rem }
+@media(max-width:670px) { .evidence-grid { grid-template-columns:1fr } }
+@media(max-width:395px) { .evidence-kpis { grid-template-columns:1fr } }

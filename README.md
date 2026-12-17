@@ -18,3 +18,7 @@ Open **Settings → Pages**, choose **Deploy from a branch**, select **main** an
 - `demo.html`: WaferScope's standalone build from the [Semiconductor Dashboard repository](https://github.com/mohammad-banari/Semiconductor_Dashboard), with a portfolio link. Update from the upstream generated build. All demo measurements are synthetic.
 
 Before adding a PDF, email, photo, or unpublished results, make sure they are intended for public display.
+
+## Research figures
+
+`research.html` separates measured thesis results from published photodetector data and from the synthetic WaferScope demo. The AFM and HRXRD figures are selected presentation outputs, not the raw files. The two Ceramics International figures are credited at the point of use under CC BY 4.0.
