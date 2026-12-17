@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="Portfolio of Mohammad Banari, solid-state physicist in Berlin. Thin-film research, wafer process monitoring, scientific data analysis and software projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mohammad Banari — Thin Films &amp; Scientific Software">
+  <meta property="og:description" content="Selected projects in semiconductor process monitoring, experimental materials research and software engineering.">
+  <title>Mohammad Banari — Thin Films &amp; Scientific Software</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="top" class="site-header">
+    <div class="wrap header-inner">
+      <a class="identity" href="#top"><span class="monogram" aria-hidden="true">MB</span><span>Mohammad Banari</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#background">Background</a>
+      </nav>
+      <a class="header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="intro">
+      <div>
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Berlin, Germany <span class="slash" aria-hidden="true">/</span> Solid-state physicist</p>
+        <h1 id="intro">Thin films, process data <em>&amp; scientific software.</em></h1>
+        <p class="lede">I’m Mohammad Banari, a physicist with a PhD in solid-state physics. I work with thin-film deposition and characterization, and build tools to make measurement data easier to inspect, compare, and explain.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+          <a class="button" href="#background">View career summary <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/wafer.svg" alt="" width="580" height="465" fetchpriority="high">
+        <figcaption><span>01 / SPATIAL METROLOGY</span><span>Illustration</span></figcaption>
+      </figure>
+    </section>
+    <div class="wrap topic-strip" aria-label="Areas of work">
+      <span>01 · Thin-film deposition</span><span>02 · Materials characterization</span><span>03 · Scientific data analysis</span>
+    </div>
+    <section class="wrap section" id="projects" aria-labelledby="projects-heading">
+      <p class="eyebrow"><span class="slash">01 /</span> Selected projects</p>
+      <h2 id="projects-heading">Software for working with data</h2>
+      <article class="feature">
+        <div class="feature-copy">
+          <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Featured · Semiconductor tools</p>
+          <h3>WaferScope</h3>
+          <p>A browser-based dashboard for thin-film process monitoring. Compare thickness, temperature, pressure, and sheet resistance against editable limits, then inspect the wafer map for a flagged run.</p>
+          <ul class="tags" aria-label="Technologies"><li>TypeScript</li><li>SVG</li><li>CSV</li><li>Playwright</li></ul>
+          <div class="actions"><a class="button primary" href="demo.html">Open interactive demo <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/mohammad-banari/Semiconductor_Dashboard">Source code <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div class="feature-data">
+          <span class="eyebrow">Demo walkthrough</span>
+          <dl><div><dt>48</dt><dd>synthetic wafers</dd></div><div><dt>137</dt><dd>sites per wafer map</dd></div></dl>
+          <div class="run"><strong>Inspect W-036</strong><span>Start in the review queue. Film thickness and pressure both exceed the sample limits.</span></div>
+        </div>
+      </article>
+      <div class="project-grid">
+        <article class="project">
+          <p class="eyebrow"><span class="slash">02</span> / Backend engineering</p>
+          <h3>Bank transaction reconciliation</h3>
+          <p>Compare a ledger and a settlement file, flag missing or conflicting records, and generate daily and monthly reports. The sample workflow shows why importing the same file twice must not change the totals.</p>
+          <ul class="tags" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>MySQL</li><li>JUnit</li></ul>
+          <a class="text-link" href="https://github.com/mohammad-banari/bank-transaction-reconciliation">Source &amp; run instructions <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project">
+          <p class="eyebrow"><span class="slash">03</span> / Applied machine learning</p>
+          <h3>Bank customer churn prediction</h3>
+          <p>A Python and Streamlit app for exploring which customers a Random Forest model flags as likely to leave. The project connects classification metrics to the cost of missing at-risk customers or contacting the wrong ones.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>scikit-learn</li><li>Streamlit</li></ul>
+          <a class="text-link" href="https://github.com/mohammad-banari/customer_churn_app">Source code <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+    <section class="research-band" id="research" aria-labelledby="research-heading">
+      <div class="wrap section">
+        <p class="eyebrow"><span class="slash">02 /</span> Research case study</p>
+        <div class="research-grid">
+          <div>
+            <h2 id="research-heading">ZnO–Cu₂O UV photodetectors</h2>
+            <p class="lede">Can changing the cerium content in ZnO nanorods change how the device responds to UV light?</p>
+            <p>Our study compared ZnO-based heterojunction devices with different Ce concentrations. We combined structural and optical characterization with electrical measurements. The published devices responded to 375 nm UV illumination without an applied bias.</p>
+            <p class="paper">M. Banari, N. Memarian, I. Concina &amp; A. Vomiero <span>·</span> <cite>Optical Materials</cite> (2023)</p>
+            <a class="text-link" href="https://doi.org/10.1016/j.optmat.2023.114576">Read the publication <span aria-hidden="true">↗</span></a>
+          </div>
+          <figure class="device">
+            <img src="assets/device.svg" alt="Conceptual cross-section showing UV light incident on a Cu₂O layer above Ce-doped ZnO nanorods and a substrate." width="480" height="295" loading="lazy">
+            <figcaption>Device concept · Schematic, not to scale</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section" id="background" aria-labelledby="background-heading">
+      <p class="eyebrow"><span class="slash">03 /</span> Career summary</p>
+      <h2 id="background-heading">From experiment to analysis</h2>
+      <div class="bio-grid">
+        <div>
+          <p class="lede">I’m interested in roles where understanding the measurement matters as much as writing the software: semiconductor process and metrology, materials R&amp;D, and industrial data analysis.</p>
+          <a class="text-link" href="resume.html">View printable career summary <span aria-hidden="true">↗</span></a>
+        </div>
+        <dl class="skills">
+          <div><dt>Education</dt><dd>PhD, Solid-State Physics · Semnan University<br>MSc studies in Physics · Freie Universität Berlin</dd></div>
+          <div><dt>Laboratory</dt><dd>Thin-film fabrication, XRD, electron microscopy, optical and electrical measurements</dd></div>
+          <div><dt>Software</dt><dd>Python for analysis and modeling; project work with TypeScript, Java, Spring Boot, and SQL</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="wrap section contact-inner">
+        <div><p class="eyebrow"><span class="slash">04 /</span> Contact</p><h2 id="contact-heading">Let’s connect.</h2><p>Based in Berlin. Open to full-time roles in semiconductor technology, R&amp;D, and industrial data analysis.</p></div>
+        <div class="actions"><a class="button primary" href="https://github.com/mohammad-banari">GitHub profile <span aria-hidden="true">↗</span></a>
+          <a class="button" href="https://orcid.org/0000-0002-3432-5546">ORCID <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>Mohammad Banari · Portfolio</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

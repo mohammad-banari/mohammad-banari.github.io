@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="465" viewBox="0 0 580 465">
+  <defs>
+    <linearGradient id="card" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#203b34"/><stop offset="1" stop-color="#101e1c"/></linearGradient>
+    <radialGradient id="wafer" cx="70%" cy="20%" r="94%"><stop stop-color="#d7f6a1"/><stop offset=".34" stop-color="#6fcda9"/><stop offset=".68" stop-color="#487793"/><stop offset="1" stop-color="#262d55"/></radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#d3eadc" stroke-opacity=".14"/></pattern>
+    <pattern id="dies" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" fill="none" stroke="#1b383b" stroke-width="1.3" opacity=".8"/><rect x="3" y="3" width="4" height="4" fill="#fff" opacity=".24"/></pattern>
+    <clipPath id="disc"><path d="M140 230a150 150 0 1 1 159 149l-9-8-9 8A150 150 0 0 1 140 230Z"/></clipPath>
+  </defs>
+  <rect width="580" height="465" fill="url(#card)"/>
+  <rect x="24" y="25" width="532" height="415" fill="url(#grid)" stroke="#d3eadc" stroke-opacity=".19"/>
+  <g fill="none" stroke="#d3eadc" stroke-opacity=".3">
+    <circle cx="290" cy="230" r="177" stroke-dasharray="2 7"/><path d="M290 46V416M102 230H478" stroke-dasharray="4 5"/>
+    <path d="M80 74h19m-9.5-9.5v19m398 0h19m-9.5-9.5v19M80 388h19m-9.5-9.5v19m398 0h19m-9.5-9.5v19"/>
+  </g>
+  <g clip-path="url(#disc)">
+    <circle cx="290" cy="230" r="150" fill="url(#wafer)"/>
+    <rect x="132" y="70" width="330" height="324" fill="url(#dies)" transform="rotate(-16 290 230)"/>
+    <path d="M140 230a150 150 0 1 1 159 149l-9-8-9 8A150 150 0 0 1 140 230Z" fill="none" stroke="#dbf2cc" stroke-width="4" opacity=".77"/>
+  </g>
+  <g fill="#e1ffb6" stroke="#e1ffb6">
+    <circle cx="366" cy="187" r="4"/><circle cx="366" cy="187" r="13" fill="none" opacity=".75"/><path d="M379 187h40l33-32h63" fill="none" opacity=".75"/>
+  </g>
+  <g fill="#e1ffb6" font-family="monospace" font-size="12" letter-spacing="1.4"><text x="448" y="143">SITE MAP</text><text x="48" y="421">DIAGRAM / 01</text></g>
+</svg>
