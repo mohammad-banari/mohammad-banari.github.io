@@ -24,7 +24,9 @@ try {
   assert.match(await page.title(), /Mohammad Banari/);
   assert.equal(await page.locator('h1').innerText(), 'Mohammad Banari');
   assert.match(await page.locator('.hero-focus').innerText(), /process data/);
-  assert.match(await page.locator('.profile-role').innerText(), /Solid-State Physicist/);
+  assert.match(await page.locator('.profile-role').innerText(), /Solid-State Physicist \(Ph\.D\.\)/);
+  assert.match(await page.getByRole('link', {name:'Email me'}).getAttribute('href'), /^mailto:.+@.+/);
+  assert.equal(await page.getByRole('link', {name:'Download CV (PDF)'}).getAttribute('href'), 'assets/Mohammad-Banari-CV.pdf');
   assert.equal(await page.locator('.profile-tags li').count(), 3);
   const portrait = page.getByRole('img', { name:'Portrait of Mohammad Banari', exact:true });
   await portrait.waitFor({state:'visible'});
@@ -55,7 +57,10 @@ try {
   assert.match(page.url(), /#semnan$/);
   await page.getByRole('link', { name:/View the photodetector case study/ }).click();
   assert.match(page.url(), /research[.]html#photodetectors$/);
-  assert.match(await page.locator('#epitaxy').innerText(), /27 nm/);
+  const epitaxy = await page.locator('#epitaxy').innerText();
+  assert.match(epitaxy, /27 nm/);
+  assert.match(epitaxy, /0\.16 nm.*0\.20 nm/);
+  assert.match(epitaxy, /largest reported shift .* 600 °C/);
   assert.match(await page.locator('#separate-run + p').innerText(), /47 nm/);
   assert.equal(await page.locator('#publications .publications li').count(), 4);
   assert.equal(await page.locator('#photodetectors a[href="https://creativecommons.org/licenses/by/4.0/"]').count(), 1);
@@ -87,12 +92,14 @@ try {
   await page.getByRole('link', { name:/Portfolio/ }).click();
   await page.getByRole('link', { name:/View printable résumé/ }).click();
   const experience = await page.locator('#experience').innerText();
-  for (const item of [/IKZ/, /NbO₂/, /post-annealing in oxygen/, /CVD.*ALD/, /Visiting Scholar/, /Laboratory Data Analyst/]) {
+  for (const item of [/IKZ/, /NbO₂/, /PLD/, /AFM/, /post-annealing in oxygen/, /CVD.*ALD/, /Visiting Scholar/, /Laboratory Data Analyst/]) {
     assert.match(experience, item);
   }
   assert.equal(await page.getByRole('link', { name:'Live demo', exact:true }).getAttribute('href'),
     'https://mohammad-banari.github.io/demo.html');
   await noOverflow([1440, 390, 320]);
+  assert.match(await page.locator('.resume-aside').innerText(), /ellipsometry/);
+  assert.equal(await page.getByRole('link', {name:'Download CV (PDF)'}).getAttribute('href'), 'assets/Mohammad-Banari-CV.pdf');
   await page.emulateMedia({media:'print'});
   assert.equal(await page.locator('.print-button').isVisible(), false);
   assert.equal(await page.locator('.site-header').isVisible(), false);

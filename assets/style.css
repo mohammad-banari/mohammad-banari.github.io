@@ -188,6 +188,9 @@ main:focus { outline:none }
 .resume-header { background:linear-gradient(112deg,#eeeaff,#f1f8ff); padding:clamp(1.1rem,3.1vw,2.2rem); border-top:4px solid #6750d4; display:flex; align-items:start; justify-content:space-between; flex-wrap:wrap; gap:.85rem 1.6rem }
 .resume-header h1 { font-size:clamp(2rem,4vw,3.6rem); margin:.5rem 0 .25rem }
 .resume-header p:not(.eyebrow) { color:var(--muted) }
+.resume-header .resume-contact { margin-top:.4rem; overflow-wrap:anywhere; color:var(--violet-dark) }
+.resume-actions { display:flex; flex-wrap:wrap; gap:.55rem }
+.evidence-note .follow-up-heading { margin-top:.85rem }
 .resume-columns { display:grid; grid-template-columns:minmax(0,1.62fr) minmax(0,1fr); gap:clamp(1.2rem,4.5vw,3.15rem); padding:clamp(1.1rem,3.1vw,2.2rem) }
 .resume-columns h2 { margin:0 0 .75rem; font-size:1.25rem; color:#372993; letter-spacing:-.02em }
 .resume-columns h3 { font-size:1.05rem; margin-bottom:.28rem; letter-spacing:-.013em }

@@ -15,3 +15,8 @@ jobs:
           node-version: '24'
       - run: npm install --no-save --ignore-scripts --no-package-lock playwright-core@1.56.1
       - run: node tests/portfolio.mjs
+      - name: Check phone emulation and fresh private sessions
+        run: node tests/waferscope-device.mjs
+      - name: Check the live WaferScope demo
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: node tests/waferscope-device.mjs https://mohammad-banari.github.io/demo.html

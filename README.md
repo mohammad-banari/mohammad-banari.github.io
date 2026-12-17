@@ -1,5 +1,9 @@
 # Mohammad Banari · Portfolio
 
+[![Portfolio checks](https://github.com/mohammad-banari/mohammad-banari.github.io/actions/workflows/check.yml/badge.svg)](https://github.com/mohammad-banari/mohammad-banari.github.io/actions/workflows/check.yml)
+
+**[Open the live portfolio](https://mohammad-banari.github.io/)** · [WaferScope demo](https://mohammad-banari.github.io/demo.html) · [Download CV](https://mohammad-banari.github.io/assets/Mohammad-Banari-CV.pdf)
+
 A static GitHub Pages site for a Berlin-based solid-state physicist. It features professional experience, measured thin-film research, the WaferScope process-monitoring demo, and a printable public résumé.
 
 ## Preview and publish
@@ -13,7 +17,7 @@ For GitHub Pages, use **Settings → Pages → Deploy from a branch → main →
 - `index.html`: homepage and software projects.
 - `experience.html`: experience at IKZ (`#ikz`), Luleå University (`#lulea`), Semnan University (`#semnan`), and Jav Afzooneh Avar (`#jaa`).
 - `research.html`: measured oxide epitaxy (`#epitaxy`), photodetector figures (`#photodetectors`), and a publication index (`#publications`). Preserve these anchors when editing.
-- `resume.html`: public career summary with a print layout.
+- `resume.html`: public career summary with a print layout. Update the public PDF at `assets/Mohammad-Banari-CV.pdf` when the résumé changes.
 - `assets/style.css`: shared navigation, section colors, layout, and print styles. `assets/figures.js` adds keyboard-accessible image enlargement; direct image links work without JavaScript.
 - `demo.html`: WaferScope's standalone build from the [Semiconductor Dashboard repository](https://github.com/mohammad-banari/Semiconductor_Dashboard), with a portfolio header and a research link. Update from the upstream generated build. All default demo measurements are synthetic.
 
@@ -21,4 +25,12 @@ The AFM and HRXRD figures are selected presentation outputs, not the raw files. 
 
 ## Checks
 
-GitHub Actions runs `tests/portfolio.mjs` in Chrome. It covers layout, internal role links, figure loading and keyboard dismissal, WaferScope, and the résumé print view.
+With Node.js 24 and Chrome installed, run the same checks as GitHub Actions:
+
+```sh
+npm install --no-save --ignore-scripts --no-package-lock playwright-core@1.56.1
+node tests/portfolio.mjs
+node tests/waferscope-device.mjs
+```
+
+The portfolio test covers responsive layout, figure loading, research and role links, and the one-page résumé. The WaferScope test starts with fresh, isolated browser sessions on desktop and in Pixel 7 touch emulation. It checks the sample results, selection, filtering, and CSV export. For the live site, run `node tests/waferscope-device.mjs https://mohammad-banari.github.io/demo.html`.
