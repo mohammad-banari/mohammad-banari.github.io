@@ -22,7 +22,10 @@ try {
 
   await visit('index.html');
   assert.match(await page.title(), /Mohammad Banari/);
-  assert.match(await page.locator('h1').innerText(), /process data/);
+  assert.equal(await page.locator('h1').innerText(), 'Mohammad Banari');
+  assert.match(await page.locator('.hero-focus').innerText(), /process data/);
+  assert.match(await page.locator('.profile-role').innerText(), /Solid-State Physicist/);
+  assert.equal(await page.locator('.profile-tags li').count(), 3);
   const portrait = page.getByRole('img', { name:'Portrait of Mohammad Banari', exact:true });
   await portrait.waitFor({state:'visible'});
   assert.deepEqual(await portrait.evaluate(async img => {
@@ -36,9 +39,10 @@ try {
   assert.equal(await page.getByRole('navigation', { name:'Explore the portfolio' }).getByRole('link').count(), 3);
   for (const [width, maxPortraitWidth] of [[1440, 94], [390, 65], [320, 65]]) {
     await page.setViewportSize({ width, height: 850 });
-    const portraitWidth = await portrait.evaluate(img => img.getBoundingClientRect().width);
+    const { width: portraitWidth, height: portraitHeight } = await portrait.boundingBox();
     assert.ok(portraitWidth >= 48 && portraitWidth <= maxPortraitWidth,
       'portrait should stay compact at ' + width + ' px');
+    assert.ok(Math.abs(portraitWidth - portraitHeight) < 1, 'portrait should be square');
   }
   await noOverflow([1440, 900, 768, 390, 320]);
   await page.getByRole('link', { name:/Explore the Visiting Scholar role/ }).click();

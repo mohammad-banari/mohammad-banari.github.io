@@ -53,11 +53,18 @@ main:focus { outline:none }
 .text-link:hover { text-decoration-thickness:2px }
 .hero-shell { background:radial-gradient(ellipse at 86% 20%,#dddcff,transparent 58%),radial-gradient(ellipse at 16% 74%,#e0f6f1,transparent 50%),#f7f8ff; border-bottom:1px solid var(--border); padding-bottom:1.5rem }
 .hero { display:grid; grid-template-columns:1.08fr .92fr; align-items:center; gap:clamp(1.6rem,4.8vw,4.2rem); padding-block:clamp(2.5rem,6.8vw,5.75rem) clamp(2.2rem,4vw,3rem) }
-.hero h1 { font-size:clamp(2.8rem,5.55vw,5.25rem); margin-block:.85rem 1rem; max-width:12ch; text-wrap:initial }
-.hero h1 em { display:block; color:var(--violet-dark); font-style:normal }
-.hero-introduction { display:grid; grid-template-columns:clamp(78px,7vw,98px) minmax(0,1fr); align-items:center; gap:clamp(.65rem,1.8vw,1.1rem) }
-.hero-portrait-frame { padding:.25rem; background:#fbfcff; border:1px solid #d8ddf1; border-radius:.78rem; box-shadow:0 3px 10px rgb(34 47 93 / 8%) }
-.hero-portrait { width:100%; aspect-ratio:4/5; object-fit:cover; object-position:50% 12%; background:#edf6fb; border-radius:.49rem }
+.profile-card { min-width:0; text-align:center; padding:clamp(1.05rem,3.2vw,2.1rem); border:1px solid #deddf3; border-radius:1.3rem; background:radial-gradient(ellipse at 50% 0%,#eeecff 0%,#fff 61%); box-shadow:var(--shadow) }
+.profile-card h1 { font-size:clamp(1.75rem,4vw,3.55rem); margin-block:.68rem .4rem }
+.hero-portrait-frame { width:clamp(78px,7vw,98px); margin-inline:auto; padding:.25rem; background:#fff; border:1px solid #d8ddf1; border-radius:.9rem; box-shadow:0 6px 15px rgb(34 47 93 / 11%) }
+.hero-portrait { width:100%; aspect-ratio:1; object-fit:cover; object-position:50% 2%; background:#edf6fb; border-radius:.62rem }
+.profile-role { display:inline-block; max-width:100%; padding:.22rem .63rem; border-radius:1.2rem; background:#eeebff; color:var(--violet-dark); font-size:.82rem; font-weight:700 }
+.profile-role span { margin-inline:.12rem }
+.hero-focus { margin-top:.85rem; font-size:clamp(1.08rem,1.9vw,1.4rem); line-height:1.25; font-weight:740; letter-spacing:-.02em; text-wrap:balance }
+.profile-card .lede { max-width:50ch; margin:.48rem auto 0; font-size:.96rem }
+.profile-tags { justify-content:center; margin-top:.85rem }
+.profile-tags li:nth-child(2) { background:#e5f7f1; color:#076057 }
+.profile-tags li:nth-child(3) { background:#e8f3ff; color:#1d548a }
+.profile-card .actions { justify-content:center; margin-top:1.05rem }
 .lab-spotlight { min-width:0; overflow:hidden; color:white; background:linear-gradient(145deg,#17254a,#332973); border:1px solid #332a70; border-radius:1.3rem; padding:.9rem; box-shadow:0 16px 38px rgb(40 43 118 / 18%) }
 .spotlight-top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:.52rem .7rem; padding:.13rem .28rem .8rem }
 .spotlight-top .eyebrow { color:#ded9ff; font-size:.68rem }
@@ -200,7 +207,6 @@ main:focus { outline:none }
 }
 @media(max-width:830px) {
   .hero { grid-template-columns:1fr; gap:1.65rem }
-  .hero h1 { max-width:17ch }
   .lab-spotlight { max-width:640px }
   .project-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
   .page-layout { grid-template-columns:minmax(0,1fr) }
@@ -216,7 +222,7 @@ main:focus { outline:none }
   .header-inner nav { width:100%; gap:.14rem; font-size:.82rem }
   .header-inner nav a { min-height:36px; padding:.35rem .45rem }
   .header-inner nav .nav-contact { border:none; margin:0 }
-  .hero-introduction { grid-template-columns:clamp(62px,17vw,74px) minmax(0,1fr); align-items:start }
+  .hero-portrait-frame { width:clamp(62px,17vw,74px) }
   .route-grid { grid-template-columns:1fr; gap:.5rem }
   .route { min-height:52px }
   .route-copy { gap:.04rem }
