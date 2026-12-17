@@ -34,6 +34,12 @@ try {
     return img.naturalWidth > 0;
   }));
   assert.equal(await page.getByRole('navigation', { name:'Explore the portfolio' }).getByRole('link').count(), 3);
+  for (const [width, maxPortraitWidth] of [[1440, 94], [390, 65], [320, 65]]) {
+    await page.setViewportSize({ width, height: 850 });
+    const portraitWidth = await portrait.evaluate(img => img.getBoundingClientRect().width);
+    assert.ok(portraitWidth >= 48 && portraitWidth <= maxPortraitWidth,
+      'portrait should stay compact at ' + width + ' px');
+  }
   await noOverflow([1440, 900, 768, 390, 320]);
   await page.getByRole('link', { name:/Explore the Visiting Scholar role/ }).click();
   assert.match(page.url(), /experience[.]html#lulea$/);
