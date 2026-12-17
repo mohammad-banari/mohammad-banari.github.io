@@ -23,6 +23,12 @@ try {
   await visit('index.html');
   assert.match(await page.title(), /Mohammad Banari/);
   assert.match(await page.locator('h1').innerText(), /process data/);
+  const portrait = page.getByRole('img', { name:'Portrait of Mohammad Banari', exact:true });
+  await portrait.waitFor({state:'visible'});
+  assert.deepEqual(await portrait.evaluate(async img => {
+    await img.decode();
+    return [img.naturalWidth, img.naturalHeight];
+  }), [750, 1013]);
   assert.ok(await page.locator('.lab-spotlight img').evaluate(async img => {
     await img.decode();
     return img.naturalWidth > 0;

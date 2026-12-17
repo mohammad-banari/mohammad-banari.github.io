@@ -55,6 +55,8 @@ main:focus { outline:none }
 .hero { display:grid; grid-template-columns:1.08fr .92fr; align-items:center; gap:clamp(1.6rem,4.8vw,4.2rem); padding-block:clamp(2.5rem,6.8vw,5.75rem) clamp(2.2rem,4vw,3rem) }
 .hero h1 { font-size:clamp(2.8rem,5.55vw,5.25rem); margin-block:.85rem 1rem; max-width:12ch; text-wrap:initial }
 .hero h1 em { display:block; color:var(--violet-dark); font-style:normal }
+.hero-introduction { display:grid; grid-template-columns:clamp(96px,11.5vw,142px) minmax(0,1fr); align-items:center; gap:clamp(.65rem,1.8vw,1.1rem) }
+.hero-portrait { width:100%; aspect-ratio:4/5; object-fit:cover; object-position:50% 12%; background:#edf6fb; border:3px solid white; border-radius:.9rem; box-shadow:0 6px 21px rgb(34 47 93 / 12%) }
 .lab-spotlight { min-width:0; overflow:hidden; color:white; background:linear-gradient(145deg,#17254a,#332973); border:1px solid #332a70; border-radius:1.3rem; padding:.9rem; box-shadow:0 16px 38px rgb(40 43 118 / 18%) }
 .spotlight-top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:.52rem .7rem; padding:.13rem .28rem .8rem }
 .spotlight-top .eyebrow { color:#ded9ff; font-size:.68rem }
@@ -213,6 +215,7 @@ main:focus { outline:none }
   .header-inner nav { width:100%; gap:.14rem; font-size:.82rem }
   .header-inner nav a { min-height:36px; padding:.35rem .45rem }
   .header-inner nav .nav-contact { border:none; margin:0 }
+  .hero-introduction { grid-template-columns:clamp(78px,23vw,110px) minmax(0,1fr); align-items:start }
   .route-grid { grid-template-columns:1fr; gap:.5rem }
   .route { min-height:52px }
   .route-copy { gap:.04rem }
