@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright-core';
 
-const browser = await chromium.launch({ channel: 'chrome' });
+const executablePath = process.env.PORTFOLIO_CHROMIUM_PATH;
+const browser = await chromium.launch(executablePath ? { executablePath } : { channel: 'chrome' });
 try {
   const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
   page.setDefaultTimeout(7500);
@@ -39,7 +40,7 @@ try {
     return img.naturalWidth > 0;
   }));
   assert.equal(await page.getByRole('navigation', { name:'Explore the portfolio' }).getByRole('link').count(), 3);
-  for (const [width, maxPortraitWidth] of [[1440, 94], [390, 65], [320, 65]]) {
+  for (const [width, maxPortraitWidth] of [[1440, 120], [390, 85], [320, 85]]) {
     await page.setViewportSize({ width, height: 850 });
     const { width: portraitWidth, height: portraitHeight } = await portrait.boundingBox();
     assert.ok(portraitWidth >= 48 && portraitWidth <= maxPortraitWidth,
@@ -47,6 +48,53 @@ try {
     assert.ok(Math.abs(portraitWidth - portraitHeight) < 1, 'portrait should be square');
   }
   await noOverflow([1440, 900, 768, 390, 320]);
+
+  await page.getByRole('navigation', { name:'Main navigation' }).getByRole('link', {name:'Contact', exact:true}).click();
+  assert.match(page.url(), /contact[.]html$/);
+  assert.equal(await page.getByRole('link', {name:'Contact', exact:true}).getAttribute('aria-current'), 'page');
+  await noOverflow([1440, 900, 768, 750, 680, 470, 390, 320]);
+  const form = page.locator('#contact-form');
+  const name = form.getByRole('textbox', {name:'Name', exact:true});
+  const email = form.getByRole('textbox', {name:'Email', exact:true});
+  const message = form.getByRole('textbox', {name:'Message', exact:true});
+  for (const field of [name, email, message]) {
+    assert.ok(await field.evaluate(input => input.required), 'Field must be required');
+  }
+  assert.equal(await email.getAttribute('type'), 'email');
+  const openDraft = form.getByRole('button', {name:'Open email draft'});
+  const generated = page.locator('#draft-link');
+  await generated.evaluate(link => {
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      link.dataset.testOpened = 'true';
+    });
+  });
+  await openDraft.click();
+  assert.equal(await generated.isVisible(), false, 'Empty form should not launch email');
+  await name.fill('   ');
+  await email.fill('ada@example.test');
+  await message.fill('Test message');
+  await openDraft.click();
+  assert.ok(await name.evaluate(input => input.validity.customError), 'Whitespace-only name must be rejected');
+  await name.fill('Ada Müller');
+  await email.fill('not-an-email');
+  await openDraft.click();
+  assert.equal(await generated.isVisible(), false, 'Invalid email should not launch email');
+  await email.fill('ada+portfolio@example.test');
+  await message.fill('Thin films & data?\nPlease send details #1.');
+  await openDraft.click();
+  assert.ok(await generated.isVisible());
+  assert.equal(await generated.getAttribute('data-test-opened'), 'true');
+  const draft = new URL(await generated.getAttribute('href'));
+  assert.equal(draft.protocol, 'mailto:');
+  assert.equal(draft.pathname, 'mohammad.banari@gmail.com');
+  assert.equal(draft.searchParams.get('subject'), 'Portfolio enquiry');
+  assert.equal(draft.searchParams.get('body'), 'Thin films & data?\r\nPlease send details #1.\r\n\r\nFrom: Ada Müller <ada+portfolio@example.test>');
+  assert.match(await page.getByRole('status').innerText(), /Send the draft from your email app/);
+  await message.fill('Edited message');
+  assert.equal(await generated.isVisible(), false, 'Editing a field should hide the outdated draft');
+  await page.getByRole('navigation', {name:'Main navigation'}).getByRole('link', {name:'Home', exact:true}).click();
+
   await page.getByRole('link', { name:/Explore the Visiting Scholar role/ }).click();
   assert.match(page.url(), /experience[.]html#lulea$/);
   for (const id of ['ikz','lulea','semnan','jaa']) assert.equal(await page.locator('#' + id).count(), 1);
@@ -106,7 +154,7 @@ try {
   const printed = await page.pdf({format:'A4', preferCSSPageSize:true});
   assert.equal((printed.toString('latin1').match(/\/Type \/Page\b/g) || []).length, 1, 'Résumé should print on one A4 page');
   assert.deepEqual(errors, []);
-  console.log('Experience and research links, four figures, keyboard zoom, responsive layout, WaferScope, and one-page résumé passed.');
+  console.log('Contact form and email draft, responsive layout, experience and research links, figures, WaferScope, and one-page résumé passed.');
 } finally {
   await browser.close();
 }

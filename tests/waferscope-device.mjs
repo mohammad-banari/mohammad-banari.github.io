@@ -3,7 +3,8 @@ import { readFile } from 'node:fs/promises';
 import { chromium, devices } from 'playwright-core';
 
 const target = process.argv[2] || new URL('../demo.html', import.meta.url).href;
-const browser = await chromium.launch({ channel: 'chrome' });
+const executablePath = process.env.PORTFOLIO_CHROMIUM_PATH;
+const browser = await chromium.launch(executablePath ? { executablePath } : { channel: 'chrome' });
 const phone = devices['Pixel 7'];
 try {
   for (const [label, options] of [
